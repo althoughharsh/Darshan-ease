@@ -7,7 +7,7 @@ import axios from 'axios';
 import App from './App';
 import { AuthProvider } from './context/AuthContext';
 
-axios.defaults.baseURL = 'http://localhost:5000/api';
+axios.defaults.baseURL = 'https://darshan-ease-zsuz.onrender.com';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
