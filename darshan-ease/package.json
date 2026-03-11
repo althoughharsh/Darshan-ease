@@ -1,0 +1,14 @@
+{
+  "name": "darshan-ease",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DarshanEase root scripts to run backend and frontend together",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm start --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm start --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
